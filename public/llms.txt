@@ -1,0 +1,27 @@
+# AI Creations Radar
+
+> 50 créations et business IA vérifiés, actualisés toutes les 12h.
+- Dernière mise à jour : 2026-12-31T05:17:00.000Z
+- Mode d'enrichissement : deterministic
+- Planification : 17 4,16 * * * (Europe/Paris)
+- Modèles suivis : 9
+- Données statiques : ./data/projects.json, ./data/stats.json, ./data/sources-health.json, ./data/meta.json
+- Flux RSS 2.0 : ./feed.xml
+- Plan du site : ./sitemap.xml
+
+## Top 15 créations vérifiées
+- Deux problèmes de trous noirs en Lean (Claude Fable 5.2, 98/100, Preuves vérifiées Lean): https://www.anthropic.com
+- TrustMRR (Multi-modèles, 97/100, 330 K$ en 9 mois): https://trustmrr.com
+- World of Oldcraft: The Broken Sky (Multi-modèles, 96/100, MMORPG · 49,5 Mrd tok): https://github.com/witnesstodark/broken-sky
+- Exploring Manhattan in 3D (Claude Opus 5.6, 96/100, 670 stations · <20s load): https://x.com/anmoltukrel/status/2135147978532737435
+- 3 Appareils Électroniques sans retouche PCB (Claude Fable 5.2, 96/100, 69 % PCB Gym · 1er essai): https://anthropic.com/research/claude-electronics-design
+- Ruhrside — Ville natale 3D (Claude Opus 5.6, 95/100, Monde ouvert jouable): https://ruhrside.com
+- Dernier Théorème de Fermat (30 h Lean) (Claude Fable 5.2, 95/100, 30 h · 1 000 agents): https://www.anthropic.com
+- A 7.7 MB Driving Game (Claude Opus 5.6, 94/100, 7,7 Mo · 41K plantes): https://x.com/LexnLin/status/2135779173344194869
+- Little Wing (Hendrix) — Tab note à note (GPT-6.3 Astra, 94/100, 1,5M vues · 1 prompt): https://gpt63-astra-cases.netlify.app
+- AbMaxx (Coach abdos IA) (Multi-modèles, 94/100, 31,8K $ MRR vérifié): https://trustmrr.com
+- Flying Racing Car & 14 Skills Three.js (Claude Opus 5.6, 93/100, 14 skills open-source): https://github.com/marginsystems/threejs-game-rendering
+- GETebook.ai (Générateur KDP) (Multi-modèles, 93/100, 180,5K $ en 5 mois): https://trustmrr.com
+- Snowbody (Snowboard Webcam) (Claude Opus 5.6, 92/100, Contrôle corporel live): https://x.com/ClaudeDevs/status/2135482570972250416
+- Slopwater (Opus 5.6 & Astra 6.3) (Claude Opus 5.6, 92/100, 26 merveilles · 4j build): https://x.com/theo/status/2135100311656366451
+- Fairwind Cyber (SEC-bench Pro 88,2 %) (Gemini 4 Carbon, 92/100, SEC-bench 88,2 %): https://deepmind.google

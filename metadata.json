@@ -1,0 +1,6 @@
+{
+  "name": "AI Creations Radar",
+  "description": "Les meilleures créations et business bâtis avec les derniers modèles IA fin 2026 : jeux jouables, mondes 3D, CAD, sciences et SaaS vérifiés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

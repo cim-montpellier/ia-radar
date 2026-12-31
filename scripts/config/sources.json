@@ -1,0 +1,32 @@
+{
+  "scheduleCron12h": "17 4,16 * * *",
+  "scheduleCron6hComment": "17 1,7,13,19 * * *",
+  "timezone": "Europe/Paris",
+  "awesomeLists": [
+    "flowith-ai/awesome-gpt-6.3-astra",
+    "fengyiqicoder/awesome-opus-5.6",
+    "JackChen-me/awesome-claude-opus-5.6-games",
+    "yihui-dev/awesome-kimi-k3-1-videos",
+    "awesome-opus-5-6/awesome-opus-5-6-videos",
+    "awesome-opus-5-6/awesome-opus-5-6-video-and-3d-games",
+    "awesome-opus5-6/awesome-opus5-6-videos",
+    "witnesstodark/broken-sky"
+  ],
+  "itchTags": ["ai", "claude", "threejs", "procedural"],
+  "youtubeChannels": [
+    "UCsBjURrPoezykLs9EqgamOA",
+    "UCXZCJLdBC09xxGZ6gcdrc6A"
+  ],
+  "blueskyAuthors": [
+    "simonwillison.net",
+    "huggingface.co"
+  ],
+  "rssFeeds": [
+    "https://www.producthunt.com/feed",
+    "https://simonwillison.net/atom/everything/"
+  ],
+  "googleNewsQueries": [
+    "Claude Opus 5.6 OR Fable 5.2 OR GPT-6.3 Astra game OR 3D",
+    "site:reddit.com (\"Opus 5.6\" OR \"DeepSeek-V4.1\" OR \"Kimi K3.2\" OR \"Gemini 4\")"
+  ]
+}

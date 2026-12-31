@@ -1,0 +1,63 @@
+name: Proposer un projet
+description: Soumettre une création IA (jeu, 3D, science, CAD, SaaS) pour AI Creations Radar.
+title: "[Projet] "
+labels: ["submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Titre du projet
+      placeholder: "Ex: Mountain King (Boss Three.js)"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL officielle (GitHub, démo, app, article ou post X)
+      placeholder: "https://github.com/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Catégorie
+      options:
+        - games-action
+        - racing-flight
+        - worlds-3d
+        - science-physics
+        - cad-hardware
+        - business-saas
+        - cinema-audio
+        - dev-agents-cyber
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: Modèle principal
+      options:
+        - Claude Opus 5.6
+        - Claude Fable 5.2
+        - GPT-6.3 Astra
+        - Gemini 4 Neon
+        - Gemini 4 Carbon
+        - Kimi K3.2 Flash
+        - Kimi K3.1 Pro
+        - DeepSeek-V4.1-Flash
+        - Multi-modèles
+    validations:
+      required: true
+  - type: input
+    id: metric
+    attributes:
+      label: Métrique vérifiable
+      placeholder: "Ex: 7,7 Mo HTML / 31K $ MRR / Open-Source MIT"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Courte description (1 à 2 phrases)
+    validations:
+      required: true

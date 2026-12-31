@@ -1,0 +1,113 @@
+name: Sync Data & Deploy GitHub Pages
+
+on:
+  schedule:
+    # Toutes les 12h (05h17 et 17h17 Europe/Paris)
+    - cron: '17 4,16 * * *'
+    # Pour passer à 6h, remplacer par :
+    # - cron: '17 1,7,13,19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+# Sécurité 2026 : permissions par défaut minimales (lecture seule).
+# Chaque job demande uniquement les droits dont il a strictement besoin.
+# Bonne pratique recommandée : épingler les actions externes (@v4/@v3)
+# sur leur commit SHA complet (40 caractères) après vérification.
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  sync-and-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pages: read
+    env:
+      TZ: Europe/Paris
+    steps:
+      - name: Checkout main repository
+        uses: actions/checkout@v4
+
+      - name: Restore previous snapshot from orphan data-store branch
+        continue-on-error: true
+        run: |
+          if git ls-remote --exit-code --heads origin data-store >/dev/null 2>&1; then
+            git fetch --depth=1 origin data-store
+            mkdir -p public/data
+            git show origin/data-store:data/projects.json > public/data/projects.json 2>/dev/null || true
+            git show origin/data-store:data/notified-tier-s.json > public/data/notified-tier-s.json 2>/dev/null || true
+          fi
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run 9-collector pipeline with Zod anti-regression guard
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/pipeline.mjs
+
+      - name: Verify generated artifacts (RSS, sitemap, llms.txt, stats)
+        run: node scripts/build-artifacts.mjs
+
+      - name: Build static site
+        run: npm run build
+
+      - name: Send optional Tier S alerts (Discord / Telegram)
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node scripts/notify.mjs
+
+      - name: Push snapshot archive to orphan data-store branch
+        if: github.event_name != 'pull_request'
+        run: |
+          TMP_DIR=$(mktemp -d)
+          cp -r public/data "$TMP_DIR/"
+          cp public/llms.txt public/sitemap.xml public/feed.xml "$TMP_DIR/"
+          git worktree add --detach "$TMP_DIR/wt"
+          cd "$TMP_DIR/wt"
+          git checkout --orphan data-store
+          git rm -rf . >/dev/null 2>&1 || true
+          cp -r "$TMP_DIR/data" .
+          cp "$TMP_DIR/llms.txt" "$TMP_DIR/sitemap.xml" "$TMP_DIR/feed.xml" .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "chore(data-store): snapshot $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push --force origin data-store
+          cd - >/dev/null
+          rm -rf "$TMP_DIR"
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: sync-and-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

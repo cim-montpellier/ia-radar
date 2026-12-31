@@ -1,0 +1,28 @@
+name: Signaler un lien mort
+description: Signaler une URL cassée, supprimée ou incorrecte dans AI Creations Radar.
+title: "[Lien mort] "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Nom ou ID du projet
+      placeholder: "Ex: 44-mountain-king-boss"
+    validations:
+      required: true
+  - type: input
+    id: broken_url
+    attributes:
+      label: URL cassée
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: replacement_url
+    attributes:
+      label: Nouvelle URL (optionnel)
+      placeholder: "https://..."
+  - type: textarea
+    id: notes
+    attributes:
+      label: Précisions (erreur 404, dépôt renommé, etc.)

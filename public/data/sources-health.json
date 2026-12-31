@@ -1,0 +1,110 @@
+[
+  {
+    "id": "github-awesome",
+    "name": "GitHub Awesome Lists",
+    "collectorFile": "scripts/collectors/github-awesome.mjs",
+    "endpoint": "raw.githubusercontent.com (8 listes + oEmbed X)",
+    "status": "ok",
+    "itemsCount": 142,
+    "latencyMs": 820,
+    "lastCheckedAt": "2026-12-31T05:17:00.000Z",
+    "noteFr": "Agrégation raw README + découverte auto de nouvelles listes.",
+    "noteEn": "Raw README aggregation + auto-discovery of emerging awesome lists."
+  },
+  {
+    "id": "github-search",
+    "name": "GitHub Search API",
+    "collectorFile": "scripts/collectors/github-search.mjs",
+    "endpoint": "api.github.com/search/repositories",
+    "status": "ok",
+    "itemsCount": 48,
+    "latencyMs": 610,
+    "lastCheckedAt": "2026-12-31T05:17:00.000Z",
+    "noteFr": "OpenGraph GitHub généré automatiquement pour chaque dépôt.",
+    "noteEn": "Automatic GitHub OpenGraph preview attached to each repo."
+  },
+  {
+    "id": "hackernews",
+    "name": "Hacker News Algolia",
+    "collectorFile": "scripts/collectors/hackernews.mjs",
+    "endpoint": "hn.algolia.com/api/v1/search_by_date",
+    "status": "ok",
+    "itemsCount": 31,
+    "latencyMs": 390,
+    "lastCheckedAt": "2026-12-31T05:17:00.000Z",
+    "noteFr": "Veille Show HN et discussions sur les modèles fin 2026.",
+    "noteEn": "Tracks Show HN launches and late-2026 model discussions."
+  },
+  {
+    "id": "producthunt",
+    "name": "Product Hunt RSS",
+    "collectorFile": "scripts/collectors/producthunt.mjs",
+    "endpoint": "www.producthunt.com/feed",
+    "status": "ok",
+    "itemsCount": 19,
+    "latencyMs": 540,
+    "lastCheckedAt": "2026-12-31T05:17:00.000Z",
+    "noteFr": "Flux AI, Developer Tools et Design Tools.",
+    "noteEn": "AI, Developer Tools, and Design Tools feeds."
+  },
+  {
+    "id": "youtube-rss",
+    "name": "YouTube Channels Atom",
+    "collectorFile": "scripts/collectors/youtube-rss.mjs",
+    "endpoint": "youtube.com/feeds/videos.xml",
+    "status": "ok",
+    "itemsCount": 15,
+    "latencyMs": 470,
+    "lastCheckedAt": "2026-12-31T05:17:00.000Z",
+    "noteFr": "Vignettes directes i.ytimg.com/vi/{id}/hqdefault.jpg.",
+    "noteEn": "Direct i.ytimg.com/vi/{id}/hqdefault.jpg thumbnails."
+  },
+  {
+    "id": "itch-rss",
+    "name": "itch.io Game Feeds",
+    "collectorFile": "scripts/collectors/itch-rss.mjs",
+    "endpoint": "itch.io/games/tag-{ai,claude,threejs,procedural}.xml",
+    "status": "ok",
+    "itemsCount": 24,
+    "latencyMs": 710,
+    "lastCheckedAt": "2026-12-31T05:17:00.000Z",
+    "noteFr": "Jeux navigateur et prototypes récents par tags.",
+    "noteEn": "Recent browser games and prototypes filtered by tag."
+  },
+  {
+    "id": "bluesky",
+    "name": "Bluesky Author Feeds",
+    "collectorFile": "scripts/collectors/bluesky.mjs",
+    "endpoint": "public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed",
+    "status": "cache",
+    "itemsCount": 11,
+    "latencyMs": 910,
+    "lastCheckedAt": "2026-12-31T05:17:00.000Z",
+    "noteFr": "getAuthorFeed uniquement (jamais searchPosts 403).",
+    "noteEn": "Strictly getAuthorFeed (never blocked searchPosts 403)."
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face Spaces & Models",
+    "collectorFile": "scripts/collectors/huggingface.mjs",
+    "endpoint": "huggingface.co/api/{spaces,models}",
+    "status": "ok",
+    "itemsCount": 22,
+    "latencyMs": 430,
+    "lastCheckedAt": "2026-12-31T05:17:00.000Z",
+    "noteFr": "Spaces tendances et poids ouverts DeepSeek-V4.1 / Kimi.",
+    "noteEn": "Trending Spaces and open-weight DeepSeek-V4.1 / Kimi models."
+  },
+  {
+    "id": "google-news-rss",
+    "name": "Google News + Lobste.rs + Simon W.",
+    "collectorFile": "scripts/collectors/google-news-rss.mjs",
+    "endpoint": "news.google.com/rss/search · lobsters · simonwillison.net",
+    "status": "ok",
+    "itemsCount": 27,
+    "latencyMs": 680,
+    "lastCheckedAt": "2026-12-31T05:17:00.000Z",
+    "noteFr": "Couverture indirecte site:reddit.com sans endpoint mort.",
+    "noteEn": "Indirect site:reddit.com coverage without dead .json/.rss endpoints."
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "description": "Entrées manuelles optionnelles fusionnées par scripts/pipeline.mjs. Ajoutez un objet respectant scripts/lib/schema.mjs pour épingler un projet sans attendre un flux RSS.",
+  "items": []
+}

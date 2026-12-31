@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Creations Radar — Créations & business bâtis avec l'IA</title>
+    <meta
+      name="description"
+      content="Jeux vidéo jouables, mondes 3D, recherches scientifiques, prototypes CAD et SaaS rentables développés avec Claude Opus 5.6, Fable 5.2, GPT-6.3 Astra, Gemini 4, Kimi K3.2 et DeepSeek-V4.1."
+    />
+    <meta property="og:site_name" content="AI Creations Radar" />
+    <meta property="og:title" content="AI Creations Radar — Créations & business bâtis avec l'IA" />
+    <meta
+      property="og:description"
+      content="50 jeux jouables, mondes 3D, sciences, CAD et SaaS vérifiés bâtis avec les derniers modèles IA fin 2026."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AI Creations Radar — Créations & business bâtis avec l'IA" />
+    <meta
+      name="twitter:description"
+      content="Annuaire statique actualisé toutes les 12h : jeux, mondes 3D, sciences, CAD et SaaS rentables IA."
+    />
+    <meta name="theme-color" content="#0b0d12" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="AI Radar" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="AI Creations Radar (RSS)"
+      href="./feed.xml"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "AI Creations Radar",
+        "description": "Annuaire statique des meilleures créations et business IA vérifiés fin 2026.",
+        "inLanguage": ["fr", "en"],
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "./#/explore?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ai-radar-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          document.documentElement.classList.toggle('dark', theme === 'dark');
+          document.documentElement.style.colorScheme = theme;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
