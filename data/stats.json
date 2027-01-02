@@ -1,0 +1,32 @@
+{
+  "total": 100,
+  "byModel": {
+    "Multi-modèles": 37,
+    "Claude Opus 5.6": 24,
+    "GPT-6.3 Astra": 27,
+    "Gemini 4 Neon": 1,
+    "DeepSeek-V4.1-Flash": 5,
+    "Kimi K3.2 Flash": 1,
+    "Claude Fable 5.2": 2,
+    "Gemini 4 Carbon": 1,
+    "Kimi K3.1 Pro": 2
+  },
+  "byCategory": {
+    "games-action": 26,
+    "worlds-3d": 7,
+    "business-saas": 2,
+    "racing-flight": 12,
+    "cinema-audio": 15,
+    "dev-agents-cyber": 28,
+    "science-physics": 5,
+    "cad-hardware": 5
+  },
+  "directLinksCount": 53,
+  "socialPostsCount": 47,
+  "byTier": {
+    "S": 18,
+    "A": 82,
+    "B": 0,
+    "C": 0
+  }
+}

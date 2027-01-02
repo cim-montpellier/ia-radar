@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>AI Creations Radar</title>
+    <link>./#/explore</link>
+    <description>Les 40 dernières créations et business IA vérifiés (Claude Opus 5.6, Fable 5.2, GPT-6.3 Astra, Gemini 4, Kimi K3.2, DeepSeek-V4.1).</description>
+    <language>fr</language>
+    <lastBuildDate>Sat, 02 Jan 2027 11:27:00 GMT</lastBuildDate>
+    <item>
+      <title>World of Oldcraft: The Broken Sky</title>
+      <link>https://github.com/witnesstodark/broken-sky</link>
+      <guid isPermaLink="false">01-world-of-oldcraft</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>games-action</category>
+      <category>Multi-modèles</category>
+      <description>MMORPG complet sous Unreal Engine 5.9 doté de quêtes et d&apos;assets modélisés sous Blender. — [games-action · Multi-modèles · Tier S 94/100 · UE 5.9 + Blender]</description>
+    </item>
+    <item>
+      <title>Exploring Manhattan in 3D</title>
+      <link>https://x.com/anmoltukrel/status/2135147978532737435</link>
+      <guid isPermaLink="false">02-exploring-manhattan-3d</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>worlds-3d</category>
+      <category>Multi-modèles</category>
+      <description>Reconstitution 3D interactive de Manhattan orchestrée par un essaim de plus de 100 agents. — [worlds-3d · Multi-modèles · Tier S 95/100 · 100+ agents]</description>
+    </item>
+    <item>
+      <title>antigravity-diagonal (Swarm Gemini 4)</title>
+      <link>https://github.com/CMZN-Consulting/antigravity-diagonal</link>
+      <guid isPermaLink="false">10-antigravity-diagonal</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>Gemini 4 Neon</category>
+      <description>Framework open source conçu pour l&apos;orchestration diagonale d&apos;agents en essaim. — [dev-agents-cyber · Gemini 4 Neon · Tier A 89/100 · Swarm open source]</description>
+    </item>
+    <item>
+      <title>Arrakeen (Vers des sables multi)</title>
+      <link>https://x.com/deni_ersht/status/2136470370395791558</link>
+      <guid isPermaLink="false">11-arrakeen-multi</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>games-action</category>
+      <category>Claude Opus 5.6</category>
+      <description>Jeu désertique multijoueur intégrant des vers des sables géants et un chat vocal. — [games-action · Claude Opus 5.6 · Tier S 90/100 · Multi + chat vocal]</description>
+    </item>
+    <item>
+      <title>Working Computer in Minecraft</title>
+      <link>https://x.com/jan_volad/status/2136599504665366537</link>
+      <guid isPermaLink="false">15-minecraft-computer</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>worlds-3d</category>
+      <category>Claude Opus 5.6</category>
+      <description>Ordinateur fonctionnel de 9 millions de blocs capable d&apos;exécuter Snake et Tetris dans Minecraft. — [worlds-3d · Claude Opus 5.6 · Tier S 96/100 · 9M blocs]</description>
+    </item>
+    <item>
+      <title>1 MB Flight Simulator</title>
+      <link>https://x.com/vib3coded/status/2136805654270505278</link>
+      <guid isPermaLink="false">18-flight-sim-1mb</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>racing-flight</category>
+      <category>Claude Opus 5.6</category>
+      <description>Simulateur de vol complet contenu dans un unique fichier HTML de 1 Mo. — [racing-flight · Claude Opus 5.6 · Tier S 91/100 · 1 Mo HTML]</description>
+    </item>
+    <item>
+      <title>Nintendo Switch Flight Stick DIY</title>
+      <link>https://x.com/emmanuel_2m/status/2136780863543390259</link>
+      <guid isPermaLink="false">20-switch-flight-stick</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <category>cad-hardware</category>
+      <category>Claude Opus 5.6</category>
+      <description>Manche de vol DIY pour Nintendo Switch combinant conception CAD, PCB sur mesure et simulateur. — [cad-hardware · Claude Opus 5.6 · Tier S 92/100 · CAD + PCB sur mesure]</description>
+    </item>
+    <item>
+      <title>Flowith</title>
+      <link>https://flowith.io</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-flowith</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · GitHub]</description>
+    </item>
+    <item>
+      <title>▶ Start on Flowith</title>
+      <link>https://flowith.io/blank</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-start-on-flowith</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · GitHub]</description>
+    </item>
+    <item>
+      <title>The launch film 6.3 Astra made itself</title>
+      <link>https://x.com/OpenAI/status/2131466959531442389</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-the-launch-film-6-3-astra-</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>@OpenAI</title>
+      <link>https://x.com/OpenAI</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-openai</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>A 12-hour Unreal, fal and Blender preview</title>
+      <link>https://x.com/xikhar/status/2131710174582960467</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-a-12-hour-unreal-fal-and-b</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>cinema-audio</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [cinema-audio · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>@xikhar</title>
+      <link>https://x.com/xikhar</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-xikhar</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>A dog that disappears when you pause</title>
+      <link>https://x.com/Elizaveta_ai/status/2131841074440118479</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-a-dog-that-disappears-when</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>@Elizaveta_ai</title>
+      <link>https://x.com/Elizaveta_ai</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-elizaveta-ai</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>@mattshumer_</title>
+      <link>https://x.com/mattshumer_</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-mattshumer</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>Afterlight, a global illumination demo in the browser</title>
+      <link>https://x.com/Dimillian/status/2131676819099361417</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-afterlight-a-global-illumi</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>@Dimillian</title>
+      <link>https://x.com/Dimillian</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-dimillian</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>A Tokyo station platform in Three.js</title>
+      <link>https://x.com/norio/status/2131707015533871262</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-a-tokyo-station-platform-i</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>@norio</title>
+      <link>https://x.com/norio</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-norio</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>6.3 Astra recreates the Sutro Baths in Blender</title>
+      <link>https://x.com/sharifshameem/status/2131470229683548483</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-6-3-astra-recreates-the-su</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>cinema-audio</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [cinema-audio · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>@sharifshameem</title>
+      <link>https://x.com/sharifshameem</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-sharifshameem</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>A glass dark mode toggle</title>
+      <link>https://x.com/matteodotsui/status/2131776178218561556</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-a-glass-dark-mode-toggle</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>@matteodotsui</title>
+      <link>https://x.com/matteodotsui</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-matteodotsui</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>“Make the most AI-slop video you possibly can”</title>
+      <link>https://x.com/MatthewBerman/status/2131483662709592168</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-make-the-most-ai-slop-vide</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>cinema-audio</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [cinema-audio · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>@MatthewBerman</title>
+      <link>https://x.com/MatthewBerman</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-matthewberman</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>Garden House, a floor plan that opens into a 3D house</title>
+      <link>https://x.com/adrianabelarde/status/2131606865507414464</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-garden-house-a-floor-plan-</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>@adrianabelarde</title>
+      <link>https://x.com/adrianabelarde</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-adrianabelarde</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>A racing game from one prompt, built over 24 hours</title>
+      <link>https://x.com/skirano/status/2131468244158726622</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-a-racing-game-from-one-pro</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>racing-flight</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [racing-flight · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>@skirano</title>
+      <link>https://x.com/skirano</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-skirano</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [dev-agents-cyber · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>6.3 Astra rebuilds the Crystal Palace in Blender</title>
+      <link>https://x.com/Dimillian/status/2131468152685121921</link>
+      <guid isPermaLink="false">awesome-gpt-6-3-astra-6-3-astra-rebuilds-the-cry</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>cinema-audio</category>
+      <category>GPT-6.3 Astra</category>
+      <description>Discovered in flowith-ai/awesome-gpt-6.3-astra. — [cinema-audio · GPT-6.3 Astra · Tier A 82/100 · X / Awesome]</description>
+    </item>
+    <item>
+      <title>![Awesome</title>
+      <link>https://awesome.re/badge.svg</link>
+      <guid isPermaLink="false">awesome-opus-5-6-awesome</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>Multi-modèles</category>
+      <description>Discovered in fengyiqicoder/awesome-opus-5.6. — [dev-agents-cyber · Multi-modèles · Tier A 82/100 · GitHub]</description>
+    </item>
+    <item>
+      <title>released Claude Opus 5.6</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <guid isPermaLink="false">awesome-opus-5-6-released-claude-opus-5-6</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>Claude Opus 5.6</category>
+      <description>Discovered in fengyiqicoder/awesome-opus-5.6. — [dev-agents-cyber · Claude Opus 5.6 · Tier A 82/100 · GitHub]</description>
+    </item>
+    <item>
+      <title>![Star History Chart</title>
+      <link>https://api.star-history.com/svg?repos=fengyiqicoder%2Fawesome-opus-5.6&amp;type=Date</link>
+      <guid isPermaLink="false">awesome-opus-5-6-star-history-chart</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>dev-agents-cyber</category>
+      <category>Multi-modèles</category>
+      <description>Discovered in fengyiqicoder/awesome-opus-5.6. — [dev-agents-cyber · Multi-modèles · Tier A 82/100 · GitHub]</description>
+    </item>
+    <item>
+      <title>Compare the games</title>
+      <link>https://agentplugins.pro/compare/opus-5-6-vs-gpt-6-3-astra</link>
+      <guid isPermaLink="false">awesome-claude-opus-5-6-games-compare-the-games</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>games-action</category>
+      <category>Multi-modèles</category>
+      <description>Discovered in JackChen-me/awesome-claude-opus-5.6-games. — [games-action · Multi-modèles · Tier A 82/100 · GitHub]</description>
+    </item>
+    <item>
+      <title>Submit it with your prompt</title>
+      <link>https://agentplugins.pro/ai-games/claude-opus-5-6/submit</link>
+      <guid isPermaLink="false">awesome-claude-opus-5-6-games-submit-it-with-you</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>games-action</category>
+      <category>Multi-modèles</category>
+      <description>Discovered in JackChen-me/awesome-claude-opus-5.6-games. — [games-action · Multi-modèles · Tier A 82/100 · GitHub]</description>
+    </item>
+    <item>
+      <title>Watch all 41 on agentplugins.pro →</title>
+      <link>https://agentplugins.pro/ai-games/claude-opus-5-6</link>
+      <guid isPermaLink="false">awesome-claude-opus-5-6-games-watch-all-41-on-ag</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>games-action</category>
+      <category>Multi-modèles</category>
+      <description>Discovered in JackChen-me/awesome-claude-opus-5.6-games. — [games-action · Multi-modèles · Tier A 82/100 · GitHub]</description>
+    </item>
+    <item>
+      <title>How to write a prompt for an AI game: what 36 real prompts have in common</title>
+      <link>https://agentplugins.pro/guides/write-an-ai-game-prompt</link>
+      <guid isPermaLink="false">awesome-claude-opus-5-6-games-how-to-write-a-pro</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>games-action</category>
+      <category>Multi-modèles</category>
+      <description>Discovered in JackChen-me/awesome-claude-opus-5.6-games. — [games-action · Multi-modèles · Tier A 82/100 · GitHub]</description>
+    </item>
+    <item>
+      <title>A Lada in the middle of nowhere</title>
+      <link>https://agentplugins.pro/ai-games/claude-opus-5-6/lada-in-the-middle-of-nowhere</link>
+      <guid isPermaLink="false">awesome-claude-opus-5-6-games-a-lada-in-the-midd</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>games-action</category>
+      <category>Multi-modèles</category>
+      <description>Discovered in JackChen-me/awesome-claude-opus-5.6-games. — [games-action · Multi-modèles · Tier A 82/100 · GitHub]</description>
+    </item>
+    <item>
+      <title>Kurogane: fight with terminal commands</title>
+      <link>https://agentplugins.pro/ai-games/claude-opus-5-6/kurogane</link>
+      <guid isPermaLink="false">awesome-claude-opus-5-6-games-kurogane-fight-wit</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>games-action</category>
+      <category>Multi-modèles</category>
+      <description>Discovered in JackChen-me/awesome-claude-opus-5.6-games. — [games-action · Multi-modèles · Tier A 82/100 · GitHub]</description>
+    </item>
+  </channel>
+</rss>

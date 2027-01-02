@@ -1,0 +1,27 @@
+# AI Creations Radar
+
+> 100 créations et business IA vérifiés, actualisés toutes les 12h.
+- Dernière mise à jour : 2027-01-02T11:27:00.898Z
+- Mode d'enrichissement : gemini
+- Planification : 17 4,16 * * * (Europe/Paris)
+- Modèles suivis : 9
+- Données statiques : ./data/projects.json, ./data/stats.json, ./data/sources-health.json, ./data/meta.json
+- Flux RSS 2.0 : ./feed.xml
+- Plan du site : ./sitemap.xml
+
+## Top 15 créations vérifiées
+- DeepSeek-V4.1-Flash-1214 (763B MIT) (DeepSeek-V4.1-Flash, 97/100, 763B MIT): https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+- Deux problèmes de trous noirs en Lean (Claude Fable 5.2, 97/100, Preuves vérifiées Lean): https://www.anthropic.com
+- Working Computer in Minecraft (Claude Opus 5.6, 96/100, 9M blocs): https://x.com/jan_volad/status/2136599504665366537
+- 3 Appareils Électroniques sans retouche PCB (Claude Fable 5.2, 96/100, 69 % PCB Gym · 1er essai): https://anthropic.com/research/claude-electronics-design
+- Exploring Manhattan in 3D (Multi-modèles, 95/100, 100+ agents): https://x.com/anmoltukrel/status/2135147978532737435
+- Designing a 3000-Part Cargo Plane (Multi-modèles, 95/100, 3 000 pièces / CFD): https://x.com/NavierAI/status/2135805136861843753
+- World of Oldcraft: The Broken Sky (Multi-modèles, 94/100, UE 5.9 + Blender): https://github.com/witnesstodark/broken-sky
+- Recreating San Francisco (69 agents) (Multi-modèles, 94/100, 69 agents / 160k bât.): https://x.com/asadbek/status/2135543819357819005
+- Slopwater (Opus 5.6 & Astra 6.3) (Multi-modèles, 93/100, 26 merveilles + QA): https://x.com/theo/status/2135100311656366451
+- A 7.7 MB Driving Game (Claude Opus 5.6, 92/100, 7,7 Mo / 41k plantes): https://x.com/LexnLin/status/2135779173344194869
+- Nintendo Switch Flight Stick DIY (Claude Opus 5.6, 92/100, CAD + PCB sur mesure): https://x.com/emmanuel_2m/status/2136780863543390259
+- Fairwind Cyber (SEC-bench Pro 88,2 %) (Gemini 4 Carbon, 92/100, SEC-bench 88,2 %): https://deepmind.google
+- Flying Racing Car & 14 Skills Three.js (Claude Opus 5.6, 91/100, WebGPU / 14 skills): https://github.com/marginsystems/threejs-game-rendering
+- 1 MB Flight Simulator (Claude Opus 5.6, 91/100, 1 Mo HTML): https://x.com/vib3coded/status/2136805654270505278
+- Aftershock (Destruction urbaine) (Claude Opus 5.6, 91/100, Physique temps réel): https://x.com/mattshumer_/status/2131474253505573013

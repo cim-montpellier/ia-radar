@@ -1,0 +1,110 @@
+[
+  {
+    "id": "github-awesome",
+    "name": "GitHub Awesome Lists",
+    "collectorFile": "scripts/collectors/github-awesome.mjs",
+    "endpoint": "github-awesome",
+    "status": "ok",
+    "itemsCount": 67,
+    "latencyMs": 2669,
+    "lastCheckedAt": "2027-01-02T11:27:00.898Z",
+    "noteFr": "Collecte réussie.",
+    "noteEn": "Fetched successfully."
+  },
+  {
+    "id": "github-search",
+    "name": "GitHub Search API",
+    "collectorFile": "scripts/collectors/github-search.mjs",
+    "endpoint": "github-search",
+    "status": "degraded",
+    "itemsCount": 48,
+    "latencyMs": 2442,
+    "lastCheckedAt": "2027-01-02T11:27:00.898Z",
+    "noteFr": "Erreur amont : HTTP 422 for https://api.github.com/search/repositories?q=(%22opus%205.6%22",
+    "noteEn": "Upstream error: HTTP 422 for https://api.github.com/search/repositories?q=(%22opus%205.6%2"
+  },
+  {
+    "id": "hackernews",
+    "name": "Hacker News Algolia",
+    "collectorFile": "scripts/collectors/hackernews.mjs",
+    "endpoint": "hackernews",
+    "status": "cache",
+    "itemsCount": 0,
+    "latencyMs": 360,
+    "lastCheckedAt": "2027-01-02T11:27:00.898Z",
+    "noteFr": "Repli cache (0 nouvel item).",
+    "noteEn": "Cache fallback (0 new items)."
+  },
+  {
+    "id": "producthunt",
+    "name": "Product Hunt RSS",
+    "collectorFile": "scripts/collectors/producthunt.mjs",
+    "endpoint": "producthunt",
+    "status": "ok",
+    "itemsCount": 12,
+    "latencyMs": 26,
+    "lastCheckedAt": "2027-01-02T11:27:00.898Z",
+    "noteFr": "Collecte réussie.",
+    "noteEn": "Fetched successfully."
+  },
+  {
+    "id": "youtube-rss",
+    "name": "YouTube Channels Atom",
+    "collectorFile": "scripts/collectors/youtube-rss.mjs",
+    "endpoint": "youtube-rss",
+    "status": "ok",
+    "itemsCount": 12,
+    "latencyMs": 23,
+    "lastCheckedAt": "2027-01-02T11:27:00.898Z",
+    "noteFr": "Collecte réussie.",
+    "noteEn": "Fetched successfully."
+  },
+  {
+    "id": "itch-rss",
+    "name": "itch.io Game Feeds",
+    "collectorFile": "scripts/collectors/itch-rss.mjs",
+    "endpoint": "itch-rss",
+    "status": "ok",
+    "itemsCount": 24,
+    "latencyMs": 649,
+    "lastCheckedAt": "2027-01-02T11:27:00.898Z",
+    "noteFr": "Collecte réussie.",
+    "noteEn": "Fetched successfully."
+  },
+  {
+    "id": "bluesky",
+    "name": "Bluesky Author Feeds",
+    "collectorFile": "scripts/collectors/bluesky.mjs",
+    "endpoint": "bluesky",
+    "status": "ok",
+    "itemsCount": 3,
+    "latencyMs": 2363,
+    "lastCheckedAt": "2027-01-02T11:27:00.898Z",
+    "noteFr": "Collecte réussie.",
+    "noteEn": "Fetched successfully."
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face Spaces & Models",
+    "collectorFile": "scripts/collectors/huggingface.mjs",
+    "endpoint": "huggingface",
+    "status": "ok",
+    "itemsCount": 17,
+    "latencyMs": 43,
+    "lastCheckedAt": "2027-01-02T11:27:00.898Z",
+    "noteFr": "Collecte réussie.",
+    "noteEn": "Fetched successfully."
+  },
+  {
+    "id": "google-news-rss",
+    "name": "Google News + Lobste.rs + Simon W.",
+    "collectorFile": "scripts/collectors/google-news-rss.mjs",
+    "endpoint": "google-news-rss",
+    "status": "ok",
+    "itemsCount": 21,
+    "latencyMs": 1633,
+    "lastCheckedAt": "2027-01-02T11:27:00.898Z",
+    "noteFr": "Collecte réussie.",
+    "noteEn": "Fetched successfully."
+  }
+]

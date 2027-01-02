@@ -1,0 +1,9 @@
+{
+  "siteTitle": "AI Creations Radar",
+  "lastUpdatedAt": "2027-01-02T11:27:00.898Z",
+  "nextRunCron": "17 4,16 * * *",
+  "timezone": "Europe/Paris",
+  "enrichmentMode": "gemini",
+  "totalProjects": 100,
+  "trackedModels": 9
+}
